@@ -1,0 +1,24 @@
+[workspace]
+name = "Udacity AI Trading Strategies - Project5"
+version = "0.1.0"
+description = "Optimizing AI Trading Algorithms"
+channels = ["conda-forge"]
+platforms = ["linux-64"]
+
+[dependencies]
+python = "3.10.*"
+numpy = "*"
+pandas = "*"
+matplotlib = "*"
+seaborn = "*"
+plotly = "*"
+scikit-learn = "*"
+yfinance = "*"
+jupyterlab = "*"
+ipykernel = "*"
+
+[pypi-dependencies]
+ta = "*"
+
+[tasks]
+lab = { cmd = "jupyter lab --no-browser --port=7772", description = "Launch Jupyter Lab."}
